@@ -1,0 +1,19 @@
+
+# Folder virtual environment
+venv/
+.venv/
+
+# File konfigurasi rahasia
+.env
+.streamlit/secrets.toml
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# File sementara
+*.log
+.DS_Store
+
+# Pengaturan editor
+.vscode/
